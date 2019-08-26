@@ -12,6 +12,7 @@ this app not designed for under 13, if you are under 13 don't use this app.
 **3- Third-party SDKs privacy policy**
 we use some Third-party services, which they have own privacy policy. by using this app you accepting they privacy policy.
 [FireBase](https://firebase.google.com/support/privacy)
+
 [Ads Network](https://www.facebook.com/ads/manage/audience_network/publisher_tos/)
 
 **4- updates**
