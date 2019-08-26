@@ -17,3 +17,6 @@ we use some Third-party services, which they have own privacy policy. by using t
 
 **4- updates**
 in any update we maybe update our privacy policy. when you updating the app please read again our privacy policy again.
+
+**5-contact us**
+you could contact us by sending email to rezav7192@gmail.com
